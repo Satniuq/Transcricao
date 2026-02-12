@@ -1,0 +1,16 @@
+# Ambiente virtual
+venv/
+
+# Áudios e transcrições
+audio/
+transcricoes/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Modelos Whisper
+*.pt
+
+# VS Code
+.vscode/
